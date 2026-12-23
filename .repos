@@ -1,0 +1,13 @@
+repositories:
+  elevation_mapping:
+    type: git
+    url: git@github.com:Muhammad540/elevation_mapping.git
+    version: main
+  kindr_ros:
+    type: git
+    url: git@github.com:SivertHavso/kindr_ros.git
+    version: galactic
+  kindr:
+    type: git
+    url: git@github.com:ANYbotics/kindr.git
+    version: release
